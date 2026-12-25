@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>翠箭くるみ | 非公開アカウント</title>
+
+<style>
+body {
+  background: #10151c;
+  color: white;
+  font-family: sans-serif;
+  margin: 0;
+}
+
+main {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.box {
+  background: #1d2733;
+  padding: 25px;
+  border-radius: 15px;
+}
+
+input {
+  padding: 12px;
+  width: 90%;
+  border-radius: 8px;
+}
+
+button {
+  background: #2795ed;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  margin-top: 15px;
+  cursor: pointer;
+}
+
+.post {
+  background: #1d2733;
+  padding: 20px;
+  margin-top: 15px;
+  border-radius: 12px;
+}
+
+#timeline {
+  display: none;
+}
+</style>
+</head>
+
+<body>
+<main>
+
+<h2>🔒 翠箭くるみ</h2>
+<p>@kurumi_private</p>
+
+<div id="login" class="box">
+  <h3>このアカウントは非公開です</h3>
+  <p>アクセスキーワードを入力してください。</p>
+
+  <input id="password" placeholder="キーワード">
+
+  <br>
+  <button onclick="check()">ログイン</button>
+
+  <p id="message"></p>
+</div>
+
+<div id="timeline">
+  <h3>非公開の投稿</h3>
+
+  <div class="post">
+    <b>翠箭くるみ</b>
+    <p>4月10日</p>
+    <p>あのこと、まだ誰にも話してない。</p>
+  </div>
+
+  <div class="post">
+    <b>翠箭くるみ</b>
+    <p>4月12日</p>
+    <p>どうしてこうなっちゃったんだろう。</p>
+  </div>
+
+</div>
+
+</main>
+
+<script>
+function check() {
+  const answer = document
+    .getElementById("password")
+    .value.trim();
+
+  if (answer === "0412") {
+    document.getElementById("login").style.display = "none";
+    document.getElementById("timeline").style.display = "block";
+  } else {
+    document.getElementById("message").textContent =
+      "パスワードが間違っています。再度お試しください。";
+  }
+}
+<script>
+function check() {
+  const answer = document.getElementById("password").value.trim();
+
+  if (answer === "krmmdry") {
+    window.location.href = "ここをくるみの鍵垢のサイトにする";
+  } else {
+    document.getElementById("message").textContent =
+      "パスワードが間違っています。再度お試しください。";
+  }
+}
+</script>
+
+
+</body>
+</html>
